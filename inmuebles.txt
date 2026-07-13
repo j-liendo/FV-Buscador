@@ -1,0 +1,172 @@
+Codigo	Nombre del Inmueble	Asesor	Tlfno
+CPD	Apartamento en la Trigaleña	Rhoney	Contactar al Agente
+WJP	Apartamento en Res Antalaya, Las Chimeneas	Concetta	Contactar al Agente
+YBR	Twonhouse en Manantial, Naguanagua	Oriana Poletti	0424-4967576
+WUW	Apartamento en la trigaleña Alta	Oriana Poletti	0424-4967577
+UAS	Apartamento en alquiler chelsea el parral	Oriana Poletti	0424-4967578
+WBA	Apartamento en Alquiler, Campo Alegre, Valencia	Oriana Poletti	0424-4967579
+AKE	Alquiler en Urb Los Mangos, Res Saugal - AKE	Oriana Poletti	0424-4967580
+AHG	APARTAMENTO EN ALQUILER, LOS MANGOS - AHG	Oriana Poletti	0424-4967581
+UIU	Apartamento en Lomas de Mañongo	Oriana Poletti	0424-4967582
+QUD	Casa Comercial en el Viñedo, Valencia	Ana Floridia	Contactar al Agente
+LOZ	Apartamento en Naguanagua, Res Aves, Las Quintas	Ana Floridia	Contactar al Agente
+KTX	Apartamento en venta en Res. Bally Suites, Urb. El Parral.	Ana Floridia	Contactar al Agente
+SOA	Hermosa casa en venta en Safari Country Club	Ana Floridia	Contactar al Agente
+POV	Casa en Venta en Terrazas del Country	Maryany	Contactar al Agente
+ZSG	Casa en Venta Valles de Camoruco	Maryany	Contactar al Agente
+JBU	Penthouse en Venta en Naguanagua 	Maryany	Contactar al Agente
+AHT	Casa en Venta en Urb. La Viña	Maryany	Contactar al Agente
+YDN	Casa en Venta en Prebo II, Valencia	Asesor Sky Martha Carusso	0424-4533541
+XWS	Apartamento en Venta La Trigaleña	Mttryc	584120430439
+QRE	Se Vende Apartamento En La Urbanizacion Tazajal	Nestor Abrahan Moreno Peña	584144709778
+GJY	Se Vende Apartamento Res Josman Urb. Los Nisperos	Maria Elena Carpio	584144336302
+RDX	Se Vende Apartamento En Residencias Isla Coral M-26, Urbanización El Parral	Ruben Antonio Del Corral Luna	584140430969
+URE	Se Vende Apartamento Pent House En La Trigaleña	Axel Daniella Fleitas Gonzalez	4127000667
+BNV	Se Vende Apartamento Residencias Monticello, Urbanizacion El Bosque	Aurelis Yasmin Solorzano	4148732786
+CKP	Terreno en Venta en Safari Ranch	Glenda Garcia	0424-4692152 
+CRO	Alquiler de Apto en Trigal Estudio, Tipo Estudio	Fernando Rosell Independiente	0414-4115184
+KZT	Townhouse en Alquiler Urb. Manantial, Res. Camuri	Nestor Abrahan Moreno Peña	0414-4709778
+RNK	Apartamento Los Nisperos	Asesor 10 Gustavo Sequera Realtor Independiente	0412-7527459
+NFC	Apartamento en Navona La Trigaleña	Asesor 10 Gustavo Sequera Realtor Independiente	0412-7527460
+WUM	Oficina en Venta en la Torre Tarbes 138	Néstor Luque & Diego Luque 	4144124095
+ASJ	Casa en Venta en Urb. Prebo 3	Luzmila Milagros Arroyo	424-4455216
+GMK	Local en Alquiler en CC Los Jarales	Vanessa Alexandra Amaya Lugo	424-4422900
+KEV	Galpon en Zona INdustrial Municipal Norte	Yisel Yoselin Escalante Rodriguez	424-4204047
+RVM	Townhouse en Venta en Res Las Riadas Urb Villas de San Diego	Vanessa Alexandra Amaya Lugo	424-4422900
+HDG	Oficina en el viñedo	Dioselina	Contactar al Agente
+FVI	Apartamento en Alquiler Res. Lugano	Claret Alejandra Torres	4144219465
+QKT	Apartamento en Venta Penthouse En Res San Francisco	Hilmar Carolina Rodriguez Salazar	4143590182
+AKI	Apartamento en Venta Res. El Castañar	Lia Rosa Riera Alvarez	4244161035
+FQM	Apartamento en Venta En Res. Gran Mandalay	Bernardo Ignacio Castillo Lopez	4244497045
+EAP	Casa en Venta De Dos Niveles Ubicada En Resid. Bosqueserino – San Diego	Jhanett Lourdes Piña De Cannella	4128303929
+YVG	Galpon en Venta Parque Comercio Industrial Castillito, San Diego	Mariugenia Silva Machado	4244337628
+PXA	Vende Apartamento Residencias Araguaney Suite	Loi Romelia Riera Alvarez	4149485774
+WEL	Vende Casa Urbanizacion Prebo II, De 2 Niveles En Calle Cerrada	Efrain Segundo Colmenarez Iglesias	4144046247
+YMQ	Se Vende Casa Urb. La Esmeralda, San Diego	Wilmer Andres Ortega Perez	4143592992
+PJA	Se Vende o Alquila Local C.I Virginia Burley	Luisa Andreina Colmenarez Osorio	4125011943
+XSQ	Apartamento en Venta Apartamento Senderos De San Diego	Luisa Andreina Colmenarez Osorio	4125011943
+YZK	Casa en Venta En Hto Royal Guataparo	Keyla Ytamar Atencio Marcano	4244213489
+HQM	Apartamento en Venta En Paso Real San Diego	Raymar Del Carmen Gonzalez Lopez	4244150077
+EQW	Town House en Venta Res. Villa Cristal	Vilyurma Alexandra Montilla Teran	4145910749
+MRI	Oficina en Alquiler Multicentro Paseo El Parral	Migdalia Elena Medina De Agar	4244365940
+GZE	Apartamento en Venta Residencias Monte Mayor	Migdalia Elena Medina De Agar	4244365940
+YKG	Apartamento en Venta Res. Las Aves, Urb. La Granja	Nancy Jeaneth Hernandez Tarazona	4144419709
+ZKH	Casa en Venta Urbanización Valle De Oro	Maria Alejandra Villamizar Guzman	4128895846
+WMM	Town House en Venta Conjunto Residencial Villas Iñaki	Marcos Tulio Moreno Valdespino	4124802043
+PKI	Alquiler Apartamento Sevilla A	Maryany	Contactar al Agente
+AXL	own House en Venta El Rincon - Res. Villa Orense	Andreina De La Rosa	0412-7479844
+KSH	Alquiler Res Chelsea Court	Yosmar	Contactar al Agente
+ORH	ALQUILA APARTAMENTO AMOBLADO  EN PORTAL DE MAÑONGO 4 / NAGUANAGUA 	Brian Jiménez 	0424-4939311
+TLZ	Venta Antalaya, Las Chimeneas	Natasha	Contactar al Agente
+PMS	Casa en Urb. Altos de Guataparo	"WILVIAN MARTINEZ	"	4244481821
+ISA	Apartamento en Venta Res Encanto III, Sabana Larga, Prebo	Johanna Sánchez	4143431427
+ZWY	Casa quinta en el Parral	Rosangela Romero	4120430045
+DUA	Chimeneas Monreale	Keyla 	Contactar al Agente
+ZYS	Res Morisca, El Parral	Ahiza Castillo	Contactar al Agente
+PSV	TH Los Faroles San Diego	Zuly Sanchez	584244236247
+ERQ	Apartamento en Venta Res Millenium Plaza	Fernando Andres Perez	4144226020
+AJE	Casa en Venta Urb. Altos De Prebo, 4 Avenidas	Fernando Andres Perez	4144226020
+YHQ	Apartamento en Alquiler En Res Alameda Suite	Ruben Antonio Del Corral Luna	4140430969
+FBJ	Apartamento en Venta La Granja Country	Sugey Milagro Marquez Perez	4128965606
+BZE	Apartamento en Venta Agua Viva	Keyla Ytamar Atencio Marcano	4244213489
+RJS	TH Las Lajas, Naguanagua	Laura	Contactar al Agente
+GNB	Apartamento en Alquiler Mañongo	Luis Leal	4149420277
+UHD	Local Mediterranean Plaza	Lorena Inojosa	4120400659
+ADG	SE Alquila Apartamento en Doral Country, Mañongo	Lorena Inojosa	4120400659
+ZVE	Alquiler en el Parral	Luis Leal	4149420277
+URW	Townhouse en Muralla Alta, Los Mangos	Rosaura	Contactar al Agente
+URA	Casa en Prebo 1	Sussel Sanchez	4244027418
+IQE	Oficina Torre Tarbes	Nestor Luje	4141240595
+EOZ	Casa exclusiva en Prebo	Giuseppe	Contactar al Agente
+FQT	Apartamento en Monte Everest	Luxury Adriana Trujillo	Contactar al Agente
+BQN	Apartamento de la Trigaleña	Marina Monzón 	0414-4000811
+DIT	Apartamento en Res Benidor, Prebo	Jessica Díaz	0412-0675657
+BRK	Apartamento en Venta en Mañongo, Monte Carlo	Veronica Virginia Marin Molina	424495342
+GTA	Apartamento en Las Chimeneas	Axel Daniella Fleitas Gonzalez	4127000667
+LXQ	Apartamento en Alquiler e Moreales	Keyla Ytamar Atencio Marcano	4244213489
+VID	Apartamento en Alquiler En La Cascada, Valles de Camoruco	Sheila Maribel Flete Fernandez	4128859888
+XKW	Local en Alquiler CC Patio Trigal	Migdalia Elena Medina De Agar	424436594
+FVU	Apartamento en Alquiler, Res Jacaranda La Trigaleña	Martin Alonso Villamizar Avendaño	42445452
+GYB	Apartamento en ALquiler, Madrid, Prebo	Luisa Andreina Colmenarez Osorio	4125011943
+RAI	Apartamento en Res Faraon, Las Chimeneas	Sheila Maribel Flete Fernandez	4128859888
+DZI	Alquila Apartamento Resd Palma De Oro	Jimmy Anthony Pereira Noguera	412615144
+WPY	Vende Apartamento Las Chimeneas	Keyla Ytamar Atencio Marcano	4244213489
+NYG	Oficina en Alquiler Oficina En Alquiler En Torre Cristal Naguanagua	Adriana Joselyn Atienzo Camargo	4144194178
+VKO	Town House en Venta Terrazas Del Country	Eduardo Jose Arcila Hurtado	4144092379
+LIK	Apartamento en Venta Res Parque Prebo	Adriana Teresa Olivares Tang	4144091369
+VAV	Town House en Venta Res. Rusticana Country	Larissa Del Carmen Romero Reyes	4244310444
+VAH	Casa en Venta Casa En La Trigaleña	Eduardo Jose Arcila Hurtado	4144092379
+HGG	Apartamento en Alquiler Calle 129 Avenida D Urbanizacion La Trigaleña Baja Valencia	Keishmer Samir Chavez Trosel	4124037361
+UPW	Apartamento en Venta – Alquiler Conjunto Residencial Valle Jardín	Adriana Teresa Olivares Tang	4144091369
+PWK	Apartamento en Venta Urbanización Terrazas Del Manantial Naguanagua Carabobo (p5)	Keishmer Samir Chavez Trosel	4124037361
+XQU	Local en Alquiler Prebo C.c. V Avenida. (kromi Market)	Nancira Gabriela Figuera Moreno	4144385398
+PKL	Apartamento en Venta Res. Assad Palace	Nancira Gabriela Figuera Moreno	4144385398
+SQR	Apartamento en Venta Res. Alameda, Urb. Los Mangos	Nancira Gabriela Figuera Moreno	4144385398
+IYM	Local en Alquiler Mini Abasto, Urb. Camoruco. Av. Bolívar Norte	Adriana Yurimar Gonzalez Sifontes	424441877
+IUW	Apartamento en Venta – Alquiler Residencias Churun Meru	Osmir Beatriz Marquez Gil	4144329483
+CWI	Apartamento en Venta Residencias Ankara	Jason Damian Peña Vieira	4144008494
+IBS	Apartamento en Venta Resd. Habitat, Urb. El Bosque	Martha Elena Carusso Delgado	4244533541
+EHX	Casa en Venta Sector El Rincón, Naguanagua Carabobo	Francys Carol Sanchez Sanchez	4126842006
+GCS	Oficina en Alquiler Torre Movilnet	Roraima Elena Cabrera Diaz	4244998493
+TCG	Apartamento en Venta Resd Bayona Country Ii	Esther Lucia Cabrera Chirinos	4144412519
+BUM	Casa en Venta Urb. El Morro I	Gabriela Isabel Girón Fagundez	4244178547
+KEC	Terreno en Venta En Venta En Urb. Monteserino, San Diego. Cerca De La Av. Don Julio Centeno	Mariana Castillo Vivas	4244622566
+HPM	Terreno en Venta Amplio Terreno Con Inventario Y Fondo De Comercio En Mañongo, Naguanagua	Mariana Castillo Vivas	4244622566
+STS	Terreno en Venta Parque Mirador	Mariana Castillo Vivas	4244622566
+ZMQ	Terreno en Venta Urb. Altamira, La Entrada, Naguanagua	Mariana Castillo Vivas	4244622566
+GKU	Casa en Venta El Bosque, Valencia	Mariana Castillo Vivas	4244622566
+ABY	CC Caribean Plaza	Daniela Machado Dorata Realty	58 416-1421577
+ULZ	APARTAMENTO EN RES SANTA CLARA, AGUA BLANCA	Johanna Sanchez Fernandez 	58 414-3431427
+JDE	CASA LOMAS DEL COUNTRY	Glorimar Bracho	4144336734
+ZMZ	En alquiler local comercial La candelaria diagonal al palacio de justicia	Oriana Poletti Pérez 	4244967576
+ETT	apartamento en Res. Monte Everest Urbanización el Parral	Maryany	Contactar al Agente
+TOY	Apto Las Chimeneas	Andreina De La Rosa Tauil	412-7479844
+WYW	Apto Las Chimeneas	Nestor Moreno	4144709778
+WSC	Th Venta Piedras pintadas	Nestor Moreno	4144709778
+TOS	Res Araks	Karla Figueroa	0424-4749662
+OUV	El Tulipán San Diego Alquiler	Andres Mendoza	4244426929
+POF	Apartamento duplex en venta o alquiler 📍Res. Risbel Garden, Urb. El Bosque, Valencia.	Marbelys González Luxury Group	4127442366
+DOU	Apartamento en alquiler 📍Res. Flamboyant, Urb. Tazajal	Marbelys González Luxury Group	4127442366
+AXH	Casa en Venta Laguna Club San Diego 	Mayela Gonzalez	4149479199
+KTG	Res. Titanium, Urb. Trigaleña Alta.	Mayela González Luxury Group	4149479199
+MQM	Apto frente a la UJAP	Xiaomara Peña	4244144733
+IMU	Apartamento en alquiler Res El Tulipán San Diego	Andres Mendoza	4244426929
+DBG	Casa en la parroquia San José	Herica Palermo	4144421146
+KTU	Apartamento en alquiler Lomas de los mangos Valencia 	Andres Mendoza	4244426929
+XHO	Alquiler Urbanización Tazajal, Naguanagua*	Concetta	4127520288
+BQI	Oficina en Alquiler en Centro Tarbes 138		4144102524
+VOU	Casa en Urb. Lomas de la Hacienda	Teresa Freites	4143586134
+GNZ	APTO EN ALQUILER TRIGALEÑA BAJA		4144102524
+GFN	CASA EN ALTOS DE GUATAPARO	Concetta	4127520288
+TAS	VILLA LAGUNA CLUB, GUATAPARO	Concetta	4127520288
+AMC	Penthouse en Terrazas del Country	Fernando	4144226020
+OEW	Casa en esquina en la urb. la campiña	Milagros Tortolero	4121788258
+UST	Apartamento en Alquiler en Trigal Centro		Contactar al Agente
+CJS	Casa en La Viña	Yoli ordosgoittiz	4244558407
+RKW	Apartamento En Res Arauca , Av Universidad Naguanagua	Javier Guada	4166447911
+VYO	Apartamento en Res Shelimar, La Trigaleña	Deborhat Contreras Independiente	Contactar al Agente
+CNF	FV Alquila Apartamento en Res Santa Clara, Agua Blanca, Valencia - CNF	Johana Lazaro	Contactar al Agente
+CVV	FV Vende Galpon en Zona Industrial norte Valencia - CVV	Concheta	Contactar al Agente
+FSC	FV Vende Lujoso Apartamento en Res Titanium Suite - FSC	Corina	Contactar al Agente
+JVP	FV Vende Apartamento en Monte Mayor San Diego - JVP	Corina	Contactar al Agente
+PRO	FV Vende Local en Shopping Center, Valencia - PRO	Mariany	Contactar al Agente
+HVV	FV Vende Casa en Altos de Guataparo - HVV	Kaliana	Contactar al Agente
+RFG	FV Vende Casa en Altos de Guataparo - RFG	Kaliana	-
+NNH	FV Vende Casa en Prebo III, Valencia - NNH	Kaliana	Contactar al Agente
+HHG	FV Vende Apartamento en Res. Betyless, Av Andres Eloy Blanco - HHG	Corina	Contactar al Agente
+EWD	FV Alquila Apartamento en Los Mangos - EWD	Lisset Teran	4144337173
+UIW	FV Alquila Townhouse en Terrazas del Country - UIW	Concheta	Contactar al Agente
+KBC	FV Vende Apartamento en Vistapo, La Trigaleña - KBC 	Realtor Jose Peñuela Independiente	Contactar al Agente
+FRH	FV Vende Apartamento en Res Vistapo, La Trigaleña - FRH	Maria Jose Castro	Contactar al Agente
+IJQ	FV Vende Casa en Santa Cecilia, Valencia - IJQ	ANNABELLA MADRID	4144720360
+LKM	FV Alquila Apartamento en Naguanagua - LKM	ANNABELLA MADRID	4144720361
+ZOW	FV Vende Terreno en San Diego, Carabobo - ZOW	lorana Diaz de Riera 	4244180358
+JLD	FV Vende Casa en Prebo II, Valencia - JLD	KARLA BETANCOURT	4127414481
+YZE	FV Vende Casa en Parque Mirador, Valencia - YZE	Asael Jose Rivas Sky Group Privilage	Contactar al Agente
+IWK	FV Alquila Apartamento en Res Monte Ararat - IWK	Xiaomara	de Luxury
+UNK	FV Vende Hermoso Apartamento en las Chimeneas - UNK		4124456702
+YAM	FV Vende Apartamento en Planta baja por remodelar en Mañongo - YAM	Concheta	Contactar al Agente
+EDL	FV Vende Townhouse en Loma del Rocio - EDL	Venta inmobiliaria valencia	4128660410
+YEL	Fv Vende Precioso Apartamento En Parque Los Mangos A, Sabana Larga, Valencia - Yel	LuxuryGroup	Buscar de quién es en Luxury
+DGJ	Fv Vende Apartamento En El Parral, Valencia - Solo Clientes - Dgj	LuxuryGroup	Buscar de quién es en Luxury
+OGQ	Fv Vende Townhouse Em La Urb Manantial, Naguanagua - Solo Clientes - Ogq	LuxuryGroup	Buscar de quién es en Luxury
