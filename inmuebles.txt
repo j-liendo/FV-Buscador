@@ -170,3 +170,59 @@ EDL	FV Vende Townhouse en Loma del Rocio - EDL	Venta inmobiliaria valencia	41286
 YEL	Fv Vende Precioso Apartamento En Parque Los Mangos A, Sabana Larga, Valencia - Yel	LuxuryGroup	Buscar de quién es en Luxury
 DGJ	Fv Vende Apartamento En El Parral, Valencia - Solo Clientes - Dgj	LuxuryGroup	Buscar de quién es en Luxury
 OGQ	Fv Vende Townhouse Em La Urb Manantial, Naguanagua - Solo Clientes - Ogq	LuxuryGroup	Buscar de quién es en Luxury
+HSP	FV VENDE APARTAMENTO EN VALLES DE CAMORUCO - HSP	Elizabeth Da Silva	4144382747
+YFD	Fv Alquila Galpón En La Candelaria, Calle Sucre Con Diaz Moreno - Yfd	Josellin Diaz	4144316736
+KFR	Fv Vende Hermoso Apartamento En La Trigaleña Baja, Valencia - Kfr	Maryany Longa	4244058099
+VEZ	FV ALQUILA GALPON EN YAGUA-SAN DIEGO - VEZ	Natasha González	4241122501
+NCS	FV Alquila Galpón en CC Industrial, Yagua-San Diego - NCS	Natasha González	4241122501
+OVO	Apartamento en alquiler Res Vulcano El Bosque	Natasha González	4241122501
+QZI	Alquiler Local comercial Campo Alegre Sector Agua Blanca	Natasha González	4241122501
+HWE	Apartamento en alquiler tipo estudio Res Hazerot Suite. Trigal Norte	Natasha González	4241122501
+GSY	Casa en Venta Trigal Norte Totalmente remodelada	Natasha González	4241122501
+SWA	Local en Agua Blanca	Teresa Freitez, Asesor Inmobiliario, Luxury Group	4243586134
+KZU	PENTHOUSE DE LUJO EN EL TRIGAL SUR	Concetta	4127520288
+JGI	Oficina en alquiler Torre Los Andes	Gabriela Sereno	4244102524
+RSW	Terreno en Venta en Jardín Mañongo.	Gabriela Sereno	4144102524
+OUQ	Excelente oportunidad, fácil acceso a la autopista,   además posee planta 50   .	Concetta	4127520288
+ERK	Galpon en venta CC Empresarial del Norte Naguanagua	Natasha González	4241122501
+DGL	EN VENTA  Townhouse a Remodelar en Villas El Encanto (Mañongo)		4125796146
+PVS	NUEVA CAPTACIÓN Hermosa casa en Venta Trigal Norte Totalmente remodelada	Maryany Longa	4244058099
+FWM	Apartamento		4244172369
+CFR	NUEVA CAPTACIÓN	Maryany Longa	4244058099
+XVD	Nueva Captación		4244172369
+CKF	En venta apartamento a remodelar de oportunidad en Naguanagua		4144001359
+KPS	Alquiler apartamento Res Vulcano Urb El Bosque	Natasha González	4241122501
+MFL	Sector Santa Rosa Valencia	Douglas Parra Agente Inmobiliario	4120445277
+VPL	✨ ¡Oportunidad de Inversión! ✨	Desconocido	4144316736
+INC	_NUEVA CAPTACIÓN_ ALQUILER DE APARTAMENTO  Los Mangos, Res	Maryany Karolina Longa Villasmil SKY GROUP Elegance - Valencia	4244058099
+FV-002	Alquila Apartamento Lomas De Los Mangos Torre 3	Natasha González	4241122501
+FV-003	Vende Apartamento	Maryany Longa	4244058099
+FV-004	Vende Apartamento	Teresa Freitez	4143586134
+FV-005	Vende Apartamento	Teresa Freitez	4143586134
+FV-006	Alquiler	Concetta	4127520288
+FV-007	Urb Valles De Camoruco	Wilmer Barbera	4244235924
+FV-008	Vende Apartamento Residencias Buena Vista Suite Trigaleña Alta	Natasha González	4241122501
+FV-009	Alquila Apartamento	Natasha González	4241122501
+FV-010	Vende Casa Impecable Casa- Quinta De Una Planta, En El Trigal Sur	Ana Floridia	4127473477
+FV-011	Vende Apartamento En Res Alameda Suites Los Mangos	Maryany Longa	4244058099
+FV-012	Alquila Apartamento ‼️	Wilmer Barbera	4244235924
+FV-013	Alquila Apartamento Lomas De Los Mangos Torre 4	Natasha González	4241122501
+FV-014	Vende Casa	Delvis Rodríguez	4145806396
+FV-015	Alquila Apartamento Con Planta 100% ‼️	Maryany Longa	4244058099
+FV-016	Alquila Apartamento De Apartamento Los Mangos, Res Encanto V	Yessica Moreno	4128832477
+FV-017	Alquila Apartamento Amoblado Res Iguazú Urb Valles De Camoruco	Yessica Moreno	4128832477
+FV-018	Alquila Oficina Torre Principal Av Bolívar Norte	Natasha González	4241122501
+FV-019	Vende Casa En Las Quintas 2 De Naguanagua Mp-8475034	Mario Pavia	4143407957
+FV-024	Vende Casa En Las Morochas De San Diego	Teresa Mirabal	4144997011
+FV-025	Vende Galpón	Jonmary Solorzano	4140441452
+FV-026	Vende Apartamento En Conjunto Residencial	Reyna Mosquera	4144291129
+FV-027	Vende Apartamento Urb El Chaguaramal, Valencia Carabobo	Jenny Villegas	4124330712
+FV-028	Vende Apartamento En La Parte Baja Y Otra En La Parte Superior	Nayceglis Castro	4145976069
+FV-029	Vende Apartamento En La Urbanización Carabobo Valencia	Francy Andreina Rojas Morillo	4244508350
+FV-030	Vende Terreno S: Local Comerci Pie De Calle Av Bolívar Norte De 2 Niveles	Manuel Bermudez	4242314714
+FV-032	Vende Apartamento En La Trigaleña Alta	Annabella Madrid	4144720360
+FV-033	Alquila Oficina Centro Comercial Otama El Viñedo	Natasha González	4241122501
+FV-034	Vende Casa En Espectacular Casa En Urb Altos De Guataparo	Maryany Longa	4244058099
+FV-035	Alquila Apartamento en la Viña	Wilmer Barbera	4244235924
+FV-037	Vende Casa – Valles De Camoruco ✨	Concetta	4127520288
+FV-038	Vende Apartamento El Rincón Naguanagua	Natasha González	4241122501
